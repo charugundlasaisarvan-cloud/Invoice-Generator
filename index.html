@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Invoice Generator with Tax Calculation</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Simple Invoice Generator</h1>
+    <div class="controls">
+      <button class="add-btn" id="addItemBtn">+ Add Item</button>
+    </div>
+    <table class="invoice-table" id="invoiceTable">
+      <thead>
+        <tr>
+          <th>Item Name</th>
+          <th>Quantity</th>
+          <th>Price per Unit</th>
+          <th>Total</th>
+          <th>Action</th>
+           </tr>
+      </thead>
+      <tbody id="invoiceBody">
+        <!-- Dynamic Item Rows -->
+      </tbody>
+    </table>
+
+    <div class="summary-area">
+      <div class="summary-label">Subtotal:</div>
+      <div class="summary-value" id="subtotal">₹0.00</div>
+      <div class="summary-label">Tax Rate:</div>
+      <div class="summary-value">18%</div>
+      <div class="summary-label">Tax Amount:</div>
+      <div class="summary-value" id="taxAmount">₹0.00</div>
+      <div class="summary-label">Grand Total:</div>
+      <div class="summary-value" id="grandTotal">₹0.00</div>
+    </div>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
